@@ -1,0 +1,117 @@
+{
+  "version": "1",
+  "phrases": [
+    {
+      "phrase": "Mayday",
+      "origin": "French (m'aider — help me)",
+      "category": "distress",
+      "definition": "International radio distress signal indicating a life-threatening emergency requiring immediate assistance.",
+      "mwEntry": "mayday",
+      "example": "Mayday, mayday, mayday — engine failure, descending through FL200."
+    },
+    {
+      "phrase": "Pan-pan",
+      "origin": "French (panne — breakdown)",
+      "category": "urgency",
+      "definition": "International urgency signal for a serious situation that does not require immediate assistance.",
+      "mwEntry": "",
+      "example": "Pan-pan, pan-pan, pan-pan — medical emergency on board, requesting priority landing."
+    },
+    {
+      "phrase": "Roger",
+      "origin": "English (R in old phonetic alphabet, meaning 'received')",
+      "category": "acknowledgment",
+      "definition": "Indicates the last transmission was received and understood.",
+      "mwEntry": "roger",
+      "example": "Descend to flight level two-four-zero. — Roger."
+    },
+    {
+      "phrase": "Wilco",
+      "origin": "English (will comply)",
+      "category": "acknowledgment",
+      "definition": "Received and will comply. Implies both receipt and intention to act.",
+      "mwEntry": "wilco",
+      "example": "Turn left heading two-seven-zero. — Wilco."
+    },
+    {
+      "phrase": "Squawk",
+      "origin": "English (from WWII IFF transponder)",
+      "category": "transponder",
+      "definition": "Set the transponder to a specific four-digit code assigned by ATC.",
+      "mwEntry": "squawk",
+      "example": "Squawk seven-seven-zero-zero for emergency."
+    },
+    {
+      "phrase": "Niner",
+      "origin": "English (modified for radio clarity)",
+      "category": "phonetics",
+      "definition": "Pronunciation of the digit 9 in aviation, altered to avoid confusion with the German word 'nein' (no).",
+      "mwEntry": "",
+      "example": "Descend and maintain flight level niner-zero."
+    },
+    {
+      "phrase": "Ident",
+      "origin": "English (identify)",
+      "category": "transponder",
+      "definition": "ATC instruction to press the IDENT button on the transponder to make the aircraft's blip stand out on radar.",
+      "mwEntry": "",
+      "example": "Confirm squawk two-one-three-four and ident."
+    },
+    {
+      "phrase": "Finals",
+      "origin": "English",
+      "category": "approach",
+      "definition": "The last straight-in segment of an approach to landing, aligned with the runway.",
+      "mwEntry": "",
+      "example": "Traffic on finals, runway two-eight, cleared to land."
+    },
+    {
+      "phrase": "Go-around",
+      "origin": "English",
+      "category": "approach",
+      "definition": "Instruction or procedure to abort a landing approach and climb away to try again.",
+      "mwEntry": "go-around",
+      "example": "Go around, traffic on the runway."
+    },
+    {
+      "phrase": "Cleared hot",
+      "origin": "Military English",
+      "category": "military",
+      "definition": "Authorization to fire weapons or engage a target.",
+      "mwEntry": "",
+      "example": "Two-one, you are cleared hot."
+    },
+    {
+      "phrase": "Bingo fuel",
+      "origin": "Military English",
+      "category": "fuel",
+      "definition": "Minimum fuel state required to return safely to base, leaving no margin for further operations.",
+      "mwEntry": "",
+      "example": "Reaching bingo fuel, RTB now."
+    },
+    {
+      "phrase": "Zulu",
+      "origin": "NATO phonetic alphabet",
+      "category": "time",
+      "definition": "Coordinated Universal Time (UTC), used universally in aviation to avoid timezone confusion.",
+      "mwEntry": "zulu",
+      "example": "Departure time is 1430 Zulu."
+    },
+    {
+      "phrase": "Adios",
+      "origin": "Spanish (a Dios — to God)",
+      "category": "greeting",
+      "definition": "Farewell; used informally on some frequency handoffs between Spanish-speaking controllers.",
+      "mwEntry": "adios",
+      "example": "Frequency change approved. Adios."
+    },
+    {
+      "phrase": "Bon voyage",
+      "origin": "French (good journey)",
+      "category": "greeting",
+      "definition": "A wish for a pleasant journey, occasionally used on oceanic or international handoffs.",
+      "mwEntry": "bon-voyage",
+      "example": "Have a good flight. Bon voyage."
+    }
+  ]
+}

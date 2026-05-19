@@ -1,0 +1,60 @@
+name: Suggest a phrase
+description: Suggest a new word or phrase for the aviation phrases list
+labels: ["phrase-suggestion"]
+body:
+  - type: input
+    id: phrase
+    attributes:
+      label: Phrase
+      placeholder: e.g. Pan-pan
+    validations:
+      required: true
+
+  - type: input
+    id: origin
+    attributes:
+      label: Origin (language / etymology)
+      placeholder: e.g. French (panne — breakdown)
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - distress
+        - urgency
+        - acknowledgment
+        - approach
+        - military
+        - fuel
+        - time
+        - phonetics
+        - transponder
+        - greeting
+        - other
+    validations:
+      required: true
+
+  - type: textarea
+    id: definition
+    attributes:
+      label: Definition
+      placeholder: Plain-English definition of the phrase
+    validations:
+      required: true
+
+  - type: input
+    id: mwEntry
+    attributes:
+      label: Merriam-Webster entry slug (if it exists)
+      description: The word as it appears in the MW URL, e.g. "mayday" for merriam-webster.com/dictionary/mayday
+      placeholder: e.g. mayday
+
+  - type: input
+    id: example
+    attributes:
+      label: Example sentence
+      description: As it would be heard on radio
+      placeholder: e.g. Mayday, mayday, mayday — engine failure.
